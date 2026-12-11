@@ -78,7 +78,7 @@
     {
       "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
       "name": "DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
-      "pricing": { "input": 0.25, "output": 1.07, "cache_hit": 0.025 },
+      "pricing": { "input": 0.35, "output": 1.4, "cache_hit": 0.049 },
       "context_window": 1048576,
       "default_max_tokens": 393216,
       "reasoning": {
@@ -180,7 +180,7 @@
     {
       "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
       "name": "GLM-5.3-Flash-UNCENSORED-TEE",
-      "pricing": { "input": 0.12, "output": 0.45, "cache_hit": 0.012 },
+      "pricing": { "input": 0.165, "output": 0.55, "cache_hit": 0.07606 },
       "context_window": 1048576,
       "default_max_tokens": 131072,
       "reasoning": {
